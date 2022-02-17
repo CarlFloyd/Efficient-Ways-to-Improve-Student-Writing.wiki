@@ -10,7 +10,9 @@ First, you need to read a lot to improve your writing. Read a variety of literat
 
 Secondly, if you are given the task to prepare some type of paper, then first be sure to study the quality samples of each of them. For example, a college student is given the task of preparing an essay, he searches for a suitable online service or [writing platform to order an essay in Canada](https://ca.edubirdie.com/essay-order) and orders it there. This is a very common practice among students. After all, professional writers will prepare a quality paper and thus provide a good example by which you can improve your writing.
 Next tip, use all the online tools available to you to check your text. After all, your writing will not be considered good if you have a lot of lexical and grammatical errors. Editing should be a must in preparing your writing. In addition, over time, you will remember the mistakes you make and avoid them in the future.
+
 Tip number 4 - Discuss your [writing](https://www.uww.edu/learn/restiptool/improve-student-writing). After. as he wrote and edited his work, let others read it. Let your friends, classmates read and express their opinion. This way you can find out whether it is clear to others that you present your thoughts, arguments, and ideas, or whether everything is consistent and logical. From the side is always much better visible. Also, be sure to discuss your work with the teacher. He will evaluate it objectively and point out the pros and cons. That way you will know what to look for in your further writing. The teacher will be sure to give you valuable advice.
+
 Well, use these tips, read a lot, study samples, discuss your writing, work on yourself constantly, and your skills will always improve.
 
 
